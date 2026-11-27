@@ -6,3 +6,6 @@ This project is for me to send HTTP POST request from a ESP8266 with information
 ### Supported temperature and humidity sensors
 * SHT31
 * DS18B20
+
+### IP address of WiFi initializing
+192.168.4.1
